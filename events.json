@@ -64,7 +64,7 @@
   },
   "foton-noic": {
     "id": "foton-noic",
-    "status": "upcoming",
+    "status": "past",
     "name": "Fóton Refratar (São Paulo) | NOIC & Hack SP",
     "translations": {
       "pt": {
@@ -81,6 +81,7 @@
       }
     },
     "photos": [],
+    "websiteUrl": "https://foton.noic.com.br",
     "registrationUrl": "https://account.hacksp.org/attend/eventos/foton-noic",
     "bannerUrl": "https://cdn.hacksp.org/events/foton/banner.png",
     "googleMapsUrl": "https://maps.app.goo.gl/dD3chTwcx5qcMQBz9"
